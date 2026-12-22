@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//aeiou.now//Annual holiday calendar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Tiongkok 2027
-X-WR-CALDESC:Tiongkok memiliki 7 hari libur nasional pada 2027.
+X-WR-CALDESC:Tiongkok memiliki total 13 hari libur nasional pada 2027.
 REFRESH-INTERVAL;VALUE=DURATION:P1W
 X-PUBLISHED-TTL:P1W
 END:VCALENDAR

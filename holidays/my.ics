@@ -3,9 +3,9 @@ VERSION:2.0
 PRODID:-//aeiou.now//Annual holiday calendar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Malaysia
-X-WR-CALDESC:Malaysia memiliki 16 hari libur nasional pada 2026. Malaysia m
- emiliki 15 hari libur nasional pada 2027. Malaysia memiliki 13 hari libur 
- nasional pada 2028.
+X-WR-CALDESC:Malaysia memiliki total 18 hari libur nasional pada 2026. Mala
+ ysia memiliki total 17 hari libur nasional pada 2027. Malaysia memiliki to
+ tal 15 hari libur nasional pada 2028.
 REFRESH-INTERVAL;VALUE=DURATION:P1W
 X-PUBLISHED-TTL:P1W
 BEGIN:VEVENT

@@ -3,9 +3,9 @@ VERSION:2.0
 PRODID:-//aeiou.now//Annual holiday calendar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:India
-X-WR-CALDESC:India memiliki 17 hari libur nasional pada 2026. India memilik
- i 17 hari libur nasional pada 2027. India memiliki 17 hari libur nasional 
- pada 2028.
+X-WR-CALDESC:India memiliki total 17 hari libur nasional pada 2026. India m
+ emiliki total 16 hari libur nasional pada 2027. India memiliki total 17 ha
+ ri libur nasional pada 2028.
 REFRESH-INTERVAL;VALUE=DURATION:P1W
 X-PUBLISHED-TTL:P1W
 BEGIN:VEVENT

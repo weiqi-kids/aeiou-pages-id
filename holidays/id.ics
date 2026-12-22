@@ -3,9 +3,9 @@ VERSION:2.0
 PRODID:-//aeiou.now//Annual holiday calendar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Indonesia
-X-WR-CALDESC:Indonesia memiliki 16 hari libur nasional pada 2026. Indonesia
-  memiliki 17 hari libur nasional pada 2027. Indonesia memiliki 16 hari lib
- ur nasional pada 2028.
+X-WR-CALDESC:Indonesia memiliki total 17 hari libur nasional pada 2026. Ind
+ onesia memiliki total 18 hari libur nasional pada 2027. Indonesia memiliki
+  total 16 hari libur nasional pada 2028.
 REFRESH-INTERVAL;VALUE=DURATION:P1W
 X-PUBLISHED-TTL:P1W
 BEGIN:VEVENT

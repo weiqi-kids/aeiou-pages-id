@@ -3,9 +3,9 @@ VERSION:2.0
 PRODID:-//aeiou.now//Annual holiday calendar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Brasil
-X-WR-CALDESC:Brasil memiliki 10 hari libur nasional pada 2026. Brasil memil
- iki 10 hari libur nasional pada 2027. Brasil memiliki 10 hari libur nasion
- al pada 2028.
+X-WR-CALDESC:Brasil memiliki total 10 hari libur nasional pada 2026. Brasil
+  memiliki total 10 hari libur nasional pada 2027. Brasil memiliki total 10
+  hari libur nasional pada 2028.
 REFRESH-INTERVAL;VALUE=DURATION:P1W
 X-PUBLISHED-TTL:P1W
 BEGIN:VEVENT
